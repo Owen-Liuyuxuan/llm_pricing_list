@@ -1,28 +1,28 @@
 {
   "total_providers": 5,
-  "total_models": 108,
+  "total_models": 92,
   "cheapest_input": {
     "provider": "Doubao",
     "model": "doubao-seedream-5-5​",
     "input_price": 0.0075,
-    "output_price": 0.3912
+    "output_price": 0.3909
   },
   "cheapest_output": {
     "provider": "Doubao",
-    "model": "doubao-seedance-2.5​按输出视频分辨率和输入是否包含视频区分定价​",
-    "input_price": 71.9434,
+    "model": "Seedance 2.5​",
+    "input_price": 0.5436,
     "output_price": 0.0
   },
   "most_expensive_input": {
     "provider": "Doubao",
-    "model": "doubao-seedance-2.5​按输出视频分辨率和输入是否包含视频区分定价​",
-    "input_price": 71.9434,
-    "output_price": 0.0
+    "model": "Seedance 2.5​",
+    "input_price": 10.4826,
+    "output_price": 71.881
   },
   "most_expensive_output": {
-    "provider": "OpenAI",
-    "model": "gpt-5.2-pro",
-    "input_price": 10.5,
-    "output_price": 84.0
+    "provider": "Doubao",
+    "model": "Seedance 2.5​",
+    "input_price": 10.4826,
+    "output_price": 71.881
   }
 }
