@@ -1,28 +1,28 @@
 {
   "total_providers": 5,
-  "total_models": 92,
+  "total_models": 88,
   "cheapest_input": {
     "provider": "Doubao",
     "model": "doubao-seedream-5-5​",
     "input_price": 0.0075,
-    "output_price": 0.3909
+    "output_price": 0.3922
   },
   "cheapest_output": {
     "provider": "Doubao",
     "model": "Seedance 2.5​",
-    "input_price": 0.5436,
+    "input_price": 0.5455,
     "output_price": 0.0
   },
   "most_expensive_input": {
     "provider": "Doubao",
     "model": "Seedance 2.5​",
-    "input_price": 10.4826,
-    "output_price": 71.881
+    "input_price": 10.5194,
+    "output_price": 72.133
   },
   "most_expensive_output": {
     "provider": "Doubao",
     "model": "Seedance 2.5​",
-    "input_price": 10.4826,
-    "output_price": 71.881
+    "input_price": 10.5194,
+    "output_price": 72.133
   }
 }
