@@ -1,17 +1,17 @@
 {
   "total_providers": 5,
-  "total_models": 27,
+  "total_models": 99,
   "cheapest_input": {
     "provider": "Doubao",
-    "model": "Doubao-Seedream-5.5",
+    "model": "Doubao-Seedream-5.5​",
     "input_price": 0.0075,
-    "output_price": 0.3907
+    "output_price": 0.3893
   },
   "cheapest_output": {
     "provider": "Doubao",
-    "model": "Doubao-Seed-2.1-lite",
-    "input_price": 0.8981,
-    "output_price": 0.2021
+    "model": "Doubao-Embedding-Vision​",
+    "input_price": 0.2685,
+    "output_price": 0.0
   },
   "most_expensive_input": {
     "provider": "OpenAI",
@@ -20,9 +20,9 @@
     "output_price": 84.0
   },
   "most_expensive_output": {
-    "provider": "OpenAI",
-    "model": "gpt-5.2-pro",
-    "input_price": 10.5,
-    "output_price": 84.0
+    "provider": "Doubao",
+    "model": "Doubao-Seedance-2.6​",
+    "input_price": 6.2651,
+    "output_price": 107.4024
   }
 }
